@@ -26,7 +26,7 @@
 
 ```xml  
 <plugin>
-    <groupId>checklocale-maven-plugin</groupId>
+    <groupId>io.github.lbellonda</groupId>
     <artifactId>checklocale</artifactId>
     <version>CURRENT_VERSION</version>
     <executions>
